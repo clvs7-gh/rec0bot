@@ -19,7 +19,7 @@
     "@slack/socket-mode": "^3.0.0",
     "@slack/web-api": "^8.0.0",
     "cron": "^4.4.0",
-    "es-toolkit": "^1.50.0",
+    "es-toolkit": "^1.53.1",
     "log4js": "^6.9.1",
     "vitest": "^4.1.12"
   },
